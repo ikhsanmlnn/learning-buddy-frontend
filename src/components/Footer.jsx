@@ -444,13 +444,12 @@ export default function Footer() {
                     flex: 1,
                     padding: '10px 16px',
                     borderRadius: '10px',
-                    border: 'none',
+                    border: '1px solid rgba(255, 255, 255, 0.3)',
                     fontSize: '14px',
                     outline: 'none',
                     background: 'rgba(255, 255, 255, 0.2)',
                     color: 'white',
-                    backdropFilter: 'blur(10px)',
-                    border: '1px solid rgba(255, 255, 255, 0.3)'
+                    backdropFilter: 'blur(10px)'
                   }}
                 />
                 <button style={{
